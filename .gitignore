@@ -1,0 +1,45 @@
+# Downloaded data (notebook 4's default folder is inside the repo)
+MintPy_example_GUNW_data/
+S1*/
+NISAR*/
+*.SAFE/
+*.h5
+*.he5
+*.hdf5
+*.nc
+*.tif
+*.tiff
+*.vrt
+*.grb
+*.grib
+*.zip
+
+# Shapefiles / study areas
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.kml
+*.kmz
+*.geojson
+
+# Credentials
+.netrc
+_netrc
+.cdsapirc
+.env
+.env.*
+*.pem
+*.key
+.urs_cookies
+
+# Environments, caches, and local settings
+.pixi/
+.venv/
+_build/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
+.DS_Store
